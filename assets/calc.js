@@ -1,0 +1,1 @@
+window.CALC={o:{a:['usd',function({nights,rate,com,shift}){return nights*shift/100*rate*com/100*12}],b:['num',function({nights,rate,com,shift}){return nights*shift/100}],c:['usd',function({nights,rate,com,shift}){return nights*shift/100*rate*com/100}]},share:"{a} a year from {b} nights a month"};
