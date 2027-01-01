@@ -29,6 +29,7 @@ Case studies and results: https://thehotelmarketing.agency/case-studies/
 - [Direct booking checklist](https://thehotelmarketing.agency/tools/direct-booking-checklist/): Twelve quick checks from search to confirmation.
 
 ## Articles
+- [Should a small hotel run Google hotel ads?](https://thehotelmarketing.agency/blog/google-hotel-ads-for-small-hotels/): Yes, if your own website shows the same price or better and people can book on a phone in a couple of minutes. If either of those is missing, fix it first, or you will pay to send guests back to the booking sites.
 - [Direct bookings or OTAs: how to find the balance](https://thehotelmarketing.agency/blog/direct-vs-ota/): Keep the travel sites for guests who do not know you. Win back the ones who do. The place to start is people searching for your hotel by name.
 - [Hotel search marketing: a plain guide](https://thehotelmarketing.agency/blog/hotel-search-guide/): Win your own name first, then your neighborhood, then your occasions. Leave “hotels in a big city” to the travel sites.
 - [Seven things that stop hotel bookings on a phone](https://thehotelmarketing.agency/blog/fix-your-booking-path/): Book a room at your own hotel, on your phone, using mobile data. You will find most of these in five minutes.
